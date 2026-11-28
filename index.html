@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyễn Ngọc Hảo — Digital Marketing Specialist Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio của Nguyễn Ngọc Hảo — Digital Marketing Specialist hơn 2 năm kinh nghiệm chạy quảng cáo Facebook, TikTok, Google; quản lý hơn 20 dự án với tổng ngân sách trên 600 triệu/tháng; ứng dụng AI & Python tự động hóa tối ưu chuyển đổi."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Trang chủ Nguyễn Ngọc Hảo">
+        <span class="brand-star" aria-hidden="true">✦</span>
+        <span class="brand-text">Ngoc Hao<span class="accent-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#about">Mục tiêu</a>
+        <a href="#experience">Kinh nghiệm</a>
+        <a href="#projects">Dự án</a>
+        <a href="#skills">Kỹ năng & Công cụ</a>
+        <a href="#achievements">Thành tựu</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Kết nối ngay</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Mở menu điều hướng"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#about">Mục tiêu</a>
+      <a href="#experience">Kinh nghiệm</a>
+      <a href="#projects">Dự án</a>
+      <a href="#skills">Kỹ năng & Công cụ</a>
+      <a href="#achievements">Thành tựu</a>
+      <a href="#contact" class="btn btn-primary">Kết nối ngay</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section-paper">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="greeting-wrap">
+            <span class="greeting-pill">xin chào</span>
+            <svg class="greeting-rays" width="28" height="24" viewBox="0 0 28 24" fill="none" aria-hidden="true">
+              <path d="M4 18L11 10" stroke="#F39B3D" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M12 20L22 14" stroke="#F39B3D" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M2 10L6 3" stroke="#F39B3D" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <h1 class="hero-title">
+            I’m <span class="text-amber">Nguyen Ngoc Hao</span>
+          </h1>
+          <p class="hero-role">
+            Digital Marketing Specialist · Performance Ads &amp; AI Automation
+          </p>
+          <p class="hero-lead">
+            Hơn <strong>2 năm kinh nghiệm</strong> chạy quảng cáo đa nền tảng (Facebook, TikTok, Google),
+            từng quản lý <strong>hơn 20 dự án</strong> với tổng ngân sách <strong>trên 600 triệu/tháng</strong>.
+            Mạnh về tối ưu chuyển đổi và ứng dụng <strong>AI &amp; Python</strong> tự động hóa quy trình quảng cáo.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#experience" class="btn btn-dark">
+              <span>Xem Kinh nghiệm &amp; Dự án</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#contact" class="btn btn-outline">Liên hệ hợp tác</a>
+          </div>
+
+          <div class="hero-mini-note">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span><strong>Phường Gò Vấp, TP.HCM</strong> · Sẵn sàng cho các dự án Performance &amp; Growth</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-stage">
+            <div class="portrait-arch" aria-hidden="true"></div>
+            <img
+              src="assets/hero-portrait.jpg"
+              alt="Chân dung minh họa Nguyễn Ngọc Hảo"
+              class="portrait-img"
+              id="heroPortrait"
+              onerror="this.style.display='none'; document.getElementById('portraitFallback').style.display='flex';"
+            />
+            <div class="portrait-fallback" id="portraitFallback" style="display:none;">
+              <div class="fallback-monogram">NH</div>
+              <p>Nguyen Ngoc Hao</p>
+              <span>Digital Marketing Specialist</span>
+            </div>
+
+            <!-- Floating Skill Pills -->
+            <div class="float-pill pill-video">🎬 Video &amp; Creative</div>
+            <div class="float-pill pill-ads">🚀 Meta · TikTok · Google</div>
+            <div class="float-pill pill-content">🤖 AI &amp; Python Tools</div>
+            <div class="float-pill pill-perf">📊 ROAS &amp; Conversion</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dark Metrics Banner -->
+      <div class="metrics-bar">
+        <div class="container metrics-grid">
+          <div class="metrics-star" aria-hidden="true">
+            <svg width="46" height="46" viewBox="0 0 46 46" fill="none">
+              <path d="M23 0L27.5 16.5L44 12L31 23L44 34L27.5 29.5L23 46L18.5 29.5L2 34L15 23L2 12L18.5 16.5L23 0Z" fill="#F2C94C"/>
+            </svg>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">2+</div>
+            <div class="metric-label">Năm kinh nghiệm thực chiến</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">20+</div>
+            <div class="metric-label">Dự án đối tác đã quản lý</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">600M+</div>
+            <div class="metric-label">Ngân sách Ads / tháng (VNĐ)</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">AI + Py</div>
+            <div class="metric-label">Tự động hóa &amp; Tool tối ưu</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee Ribbon -->
+    <div class="marquee-strip" aria-label="Chuyên môn chính">
+      <div class="marquee-track">
+        <span>Facebook Ads</span><span class="sun">🔆</span>
+        <span>TikTok Ads &amp; Shop</span><span class="sun">🔆</span>
+        <span>Google Ads</span><span class="sun">🔆</span>
+        <span>A/B Testing</span><span class="sun">🔆</span>
+        <span>Looker Studio</span><span class="sun">🔆</span>
+        <span>AI Automation</span><span class="sun">🔆</span>
+        <span>Python Tools</span><span class="sun">🔆</span>
+        <span>Facebook Ads</span><span class="sun">🔆</span>
+        <span>TikTok Ads &amp; Shop</span><span class="sun">🔆</span>
+        <span>Google Ads</span><span class="sun">🔆</span>
+        <span>A/B Testing</span><span class="sun">🔆</span>
+        <span>Looker Studio</span><span class="sun">🔆</span>
+        <span>AI Automation</span><span class="sun">🔆</span>
+        <span>Python Tools</span><span class="sun">🔆</span>
+      </div>
+    </div>
+
+    <!-- About / Objective & Education -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow">01 / Mục tiêu &amp; Định hướng</p>
+          <h2 class="section-title">về tôi<span class="text-amber">.</span></h2>
+          <p class="about-text">
+            Tôi có hơn <strong>2 năm kinh nghiệm</strong> chạy quảng cáo Facebook, TikTok và Google,
+            từng quản lý <strong>hơn 20 dự án</strong> với tổng ngân sách <strong>trên 600 triệu mỗi tháng</strong>.
+            Tôi mạnh về tối ưu chuyển đổi quảng cáo, đồng thời có thể ứng dụng AI để tự động hóa quy trình,
+            xây dựng công cụ bằng <strong>AI và Python</strong> để hỗ trợ công việc chạy quảng cáo đạt hiệu suất cao nhất.
+          </p>
+
+          <div class="pillars-grid">
+            <div class="pillar-card">
+              <span class="pillar-icon">📈</span>
+              <h3>Tối ưu chuyển đổi</h3>
+              <p>Chạy A/B test, kiểm soát chỉ số hằng ngày và tái phân bổ ngân sách để tối đa hóa doanh thu &amp; ROAS (đạt mức 8–9 tại nhãn hàng).</p>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-icon">🤖</span>
+              <h3>AI &amp; Python Tools</h3>
+              <p>Tự xây dựng công cụ hỗ trợ chạy quảng cáo bằng AI &amp; Python, tự động hóa báo cáo, viết content và tạo creative nhanh chóng.</p>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-icon">🤝</span>
+              <h3>Tư duy kinh doanh</h3>
+              <p>Am hiểu insight khách hàng, đề xuất chương trình khuyến mãi và workflow chốt đơn giúp tỷ lệ đối tác quay lại đạt hơn 50%.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="edu-card reveal">
+          <div class="edu-header">
+            <span class="badge badge-dark">Học vấn</span>
+            <span class="edu-period font-mono">2021 – 2025</span>
+          </div>
+          <h3 class="edu-school">Trường Đại học Nguyễn Tất Thành</h3>
+          <p class="edu-degree">Cử nhân Chuyên ngành Marketing</p>
+
+          <div class="edu-stats">
+            <div class="edu-stat-box">
+              <span class="stat-k">GPA</span>
+              <span class="stat-v font-mono">3.14 / 4.0</span>
+            </div>
+            <div class="edu-stat-box">
+              <span class="stat-k">Tốt nghiệp</span>
+              <span class="stat-v">Tháng 03 / 2025</span>
+            </div>
+          </div>
+
+          <div class="edu-divider"></div>
+
+          <h4 class="edu-subhead">Thành tựu nổi bật</h4>
+          <ul class="clean-list">
+            <li>🏆 <strong>Giải Nhì</strong> Cuộc thi Kinh doanh Số</li>
+            <li>🎨 <strong>Giải Ba</strong> Cuộc thi Design Thinking</li>
+            <li>💡 <strong>Giải Khuyến khích</strong> Cuộc thi Sinh viên Khởi nghiệp</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Work Experience (Updated from 2+ Years CV) -->
+    <section class="section section-tinted" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">02 / Kinh nghiệm làm việc (2+ năm)</p>
+          <h2 class="section-title">Work Experience<span class="text-coral">.</span></h2>
+          <p class="section-desc">
+            Hành trình phát triển từ Digital Marketing Intern đến Digital Marketing Specialist trực tiếp quản lý đa dự án và ngân sách lớn.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Experience 1: ADSAGENCY VIỆT NAM -->
+          <article class="exp-card reveal">
+            <div class="exp-meta">
+              <span class="exp-date font-mono">03/2026 – 11/2026</span>
+              <span class="badge badge-coral">Digital Marketing Specialist</span>
+            </div>
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Digital Marketing Specialist</h3>
+                <p class="exp-company">CÔNG TY TNHH ADSAGENCY VIỆT NAM</p>
+              </div>
+              <div class="exp-highlights">
+                <span class="kpi-chip">20+ Dự án đối tác</span>
+                <span class="kpi-chip">&gt;600 triệu/tháng</span>
+                <span class="kpi-chip">Retention &gt;50%</span>
+              </div>
+            </div>
+
+            <div class="exp-columns">
+              <div>
+                <h4>Trách nhiệm &amp; Thành quả chính</h4>
+                <ul class="bullet-list">
+                  <li>Quản lý <strong>hơn 20 dự án</strong> của đối tác với tổng ngân sách quảng cáo <strong>hơn 600 triệu/tháng</strong>, trực tiếp mang lại khách hàng, doanh thu và lợi nhuận cho đối tác.</li>
+                  <li>Tiếp nhận dự án, nghiên cứu sản phẩm, tệp khách hàng và mục tiêu kinh doanh để lập kế hoạch quảng cáo &amp; đề xuất chương trình khuyến mãi phù hợp.</li>
+                  <li>Triển khai quảng cáo đa kênh trên <strong>Facebook, TikTok, TikTok Shop</strong>; theo dõi chỉ số hằng ngày và điều chỉnh ngân sách, tệp đối tượng theo hiệu quả thực tế.</li>
+                  <li>Phối hợp sản xuất nội dung đánh trúng insight khách hàng; lên phương án <strong>A/B test</strong>, phân tích số liệu và đề xuất hướng tối ưu liên tục.</li>
+                </ul>
+              </div>
+              <div class="story-box">
+                <h4>Tối ưu hệ thống &amp; Công cụ AI</h4>
+                <p>
+                  Xây dựng các <strong>Tool cá nhân bằng AI</strong> hỗ trợ quy trình chạy quảng cáo, phân tích dữ liệu và tối ưu vận hành chiến dịch hằng ngày.
+                </p>
+                <div class="exp-moments">
+                  <span>🤖 Xây dựng Tool AI cá nhân hỗ trợ Ads</span>
+                  <span>🔁 Tỷ lệ đối tác quay lại sử dụng dịch vụ &gt;50%</span>
+                  <span>🧪 A/B Test bài bản theo mục tiêu lợi nhuận</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Experience 2: JAPANA VIỆT NAM -->
+          <article class="exp-card reveal">
+            <div class="exp-meta">
+              <span class="exp-date font-mono">06/2025 – 02/2026</span>
+              <span class="badge badge-amber">In-house Brand · ROAS 8–9</span>
+            </div>
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Digital Marketing</h3>
+                <p class="exp-company">CÔNG TY CỔ PHẦN JAPANA VIỆT NAM</p>
+              </div>
+              <div class="exp-highlights">
+                <span class="kpi-chip">Ngân sách ~100M/tháng</span>
+                <span class="kpi-chip">Doanh thu 800–900M/tháng</span>
+                <span class="kpi-chip">ROAS ~8–9</span>
+              </div>
+            </div>
+
+            <div class="exp-columns">
+              <div>
+                <h4>Trách nhiệm &amp; Thành quả chính</h4>
+                <ul class="bullet-list">
+                  <li>Quản lý và vận hành quảng cáo <strong>Facebook, TikTok, Google</strong> cho nhãn hàng với ngân sách <strong>~100 triệu/tháng</strong>, mang về doanh thu <strong>800 triệu – 900 triệu/tháng (ROAS ~8–9)</strong>.</li>
+                  <li>Phối hợp ngành hàng đề xuất chương trình khuyến mãi &amp; nội dung; nắm vững chính sách từng nền tảng để chiến dịch tuân thủ quy định, hạn chế từ chối.</li>
+                  <li>Đề xuất kịch bản content, video chạy ads và nghiên cứu từ khóa Google Ads để liên tục làm mới creative.</li>
+                  <li>Chạy <strong>A/B testing</strong> và tối ưu chiến dịch hằng ngày đồng bộ trên cả 3 nền tảng.</li>
+                </ul>
+              </div>
+              <div class="story-box">
+                <h4>Workflow &amp; Báo cáo dữ liệu</h4>
+                <p>
+                  Thiết lập workflow bán hàng và chốt đơn xuyên suốt trên các kênh quảng cáo, trực quan hóa báo cáo hiệu quả bằng <strong>Google Looker Studio</strong>.
+                </p>
+                <div class="exp-moments">
+                  <span>📊 Báo cáo hiệu suất qua Looker Studio</span>
+                  <span>🛒 Workflow bán hàng &amp; chốt đơn đa kênh</span>
+                  <span>🛡️ Kiểm soát chính sách Facebook, TikTok, Google</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Experience 3: HV HOLDINGS -->
+          <article class="exp-card reveal">
+            <div class="exp-meta">
+              <span class="exp-date font-mono">10/2024 – 04/2025</span>
+              <span class="badge badge-dark">Global E-commerce · US Market</span>
+            </div>
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Digital Marketing Intern / Fresher</h3>
+                <p class="exp-company">CÔNG TY TNHH HV HOLDINGS</p>
+              </div>
+              <div class="exp-highlights">
+                <span class="kpi-chip">Top 3.000 Amazon US</span>
+                <span class="kpi-chip">ROAS 4 (~31.5M/tháng)</span>
+                <span class="kpi-chip">100+ Creative/tháng</span>
+              </div>
+            </div>
+
+            <div class="exp-columns">
+              <div>
+                <h4>Trách nhiệm &amp; Thành quả chính</h4>
+                <ul class="bullet-list">
+                  <li>Đưa sản phẩm kem trị thâm mắt <strong>Abera</strong> lọt <strong>Top 3.000 ngành Beauty &amp; Personal Care trên Amazon</strong> sau 4 tháng thông qua tối ưu Facebook Ads, landing page và creative.</li>
+                  <li>Trực tiếp chạy Facebook Ads thị trường Mỹ với ngân sách <strong>~7,8 triệu/tháng</strong>, đạt <strong>ROAS 4 (~31,5 triệu doanh thu/tháng)</strong>.</li>
+                  <li>Thiết kế landing page chuyển đổi và sản xuất <strong>hơn 100 creative/tháng</strong> phục vụ test quảng cáo.</li>
+                </ul>
+              </div>
+              <div class="story-box">
+                <h4>Thị trường quốc tế</h4>
+                <p>
+                  Thực chiến trọn quy trình sản phẩm Việt vươn ra thị trường Mỹ trên Amazon &amp; Meta Ads, rèn luyện tốc độ sản xuất creative số lượng lớn và tối ưu tỷ lệ chuyển đổi.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects / Case Studies -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">03 / Dự án &amp; Chiến dịch tiêu biểu</p>
+          <h2 class="section-title">Case Studies<span class="text-amber">.</span></h2>
+          <p class="section-desc">
+            Tổng hợp các dự án tiêu biểu ở mảng Performance Ads, Thương hiệu và Khởi nghiệp số.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Lọc dự án theo danh mục">
+          <button class="filter-btn active" data-filter="all" type="button">Tất cả (5)</button>
+          <button class="filter-btn" data-filter="performance" type="button">Performance &amp; E-com</button>
+          <button class="filter-btn" data-filter="branding" type="button">Brand Awareness</button>
+          <button class="filter-btn" data-filter="startup" type="button">Dự án Sinh viên</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Case Study 1: Japana Growth -->
+          <article class="project-card featured-card reveal" data-category="performance">
+            <div class="project-top">
+              <span class="badge badge-amber">In-house Growth · Đa kênh</span>
+              <span class="project-tag font-mono">06/2025 – 02/2026</span>
+            </div>
+            <h3 class="project-title">Japana Việt Nam — Vận hành Ads đa kênh đạt doanh thu 800–900M/tháng</h3>
+            <p class="project-summary">
+              Điều phối đồng thời Facebook, TikTok &amp; Google Ads cho nhãn hàng, xây dựng workflow chốt đơn và
+              báo cáo Looker Studio giúp tối ưu chi phí và duy trì hiệu suất cao.
+            </p>
+            <div class="kpi-grid-4">
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">800–900M</span>
+                <span class="kpi-lbl">Doanh thu / tháng</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">~100M</span>
+                <span class="kpi-lbl">Ngân sách / tháng</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">8 – 9</span>
+                <span class="kpi-lbl">ROAS trung bình</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">3 Kênh</span>
+                <span class="kpi-lbl">FB · TikTok · Google</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <span class="budget-note">A/B Testing &amp; Looker Studio Workflow</span>
+              <button class="btn btn-dark btn-sm open-modal-btn" data-case="japana" type="button">
+                Chi tiết triển khai →
+              </button>
+            </div>
+          </article>
+
+          <!-- Case Study 2: Vissan -->
+          <article class="project-card featured-card reveal" data-category="branding">
+            <div class="project-top">
+              <span class="badge badge-coral">Brand Awareness · Gen Z</span>
+              <span class="project-tag font-mono">09/2025 – 12/2025</span>
+            </div>
+            <h3 class="project-title">VISSAN — Trẻ hóa thương hiệu &amp; Chinh phục tệp khách hàng Gen Z</h3>
+            <p class="project-summary">
+              Chuyển dịch hình ảnh cho các dòng sản phẩm mới (Hot dog WOW, Gò Bì ớt xiêm, Xúc xích Bavaria)
+              trên hệ sinh thái Facebook, Instagram &amp; TikTok với ngân sách 15M/tháng.
+            </p>
+            <div class="kpi-grid-4">
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">4.0M+</span>
+                <span class="kpi-lbl">Tổng lượt xem</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">2.5M+</span>
+                <span class="kpi-lbl">Reach / nền tảng</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">3%</span>
+                <span class="kpi-lbl">CTR</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">120K+</span>
+                <span class="kpi-lbl">Link Clicks</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <span class="budget-note">CPC tối ưu: <strong class="font-mono">2.000 VNĐ</strong> · O2O Traffic</span>
+              <button class="btn btn-dark btn-sm open-modal-btn" data-case="vissan" type="button">
+                Xem chiến lược →
+              </button>
+            </div>
+          </article>
+
+          <!-- Case Study 3: Abera Amazon US -->
+          <article class="project-card reveal" data-category="performance">
+            <div class="project-top">
+              <span class="badge badge-dark">Global Market · Amazon US</span>
+              <span class="project-tag font-mono">HV Holdings</span>
+            </div>
+            <h3 class="project-title">ABERA Eye Cream — Top 3.000 Beauty &amp; Personal Care Amazon</h3>
+            <p class="project-summary">
+              Tối ưu Facebook Ads thị trường Mỹ (~7,8M/tháng), thiết kế landing page và sản xuất hơn 100 creative/tháng,
+              đưa sản phẩm lọt Top 3.000 ngành hàng trên Amazon sau 4 tháng.
+            </p>
+            <div class="kpi-grid-2">
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">Top 3.000</span>
+                <span class="kpi-lbl">Amazon US (4 tháng)</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">ROAS 4</span>
+                <span class="kpi-lbl">~31,5M doanh thu/tháng</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <span class="budget-note">100+ Creative / tháng</span>
+              <button class="btn btn-outline btn-sm open-modal-btn" data-case="abera" type="button">
+                Xem tóm tắt →
+              </button>
+            </div>
+          </article>
+
+          <!-- Case Study 4: Anh Thao Store Pijamas (Tóm lược gọn theo yêu cầu) -->
+          <article class="project-card reveal" data-category="performance">
+            <div class="project-top">
+              <span class="badge badge-coral">TikTok Shop · GMV Max + AI</span>
+              <span class="project-tag font-mono">Tóm lược</span>
+            </div>
+            <h3 class="project-title">Anh Thảo Store Pijamas — Tối ưu GMV Max &amp; Video AI</h3>
+            <p class="project-summary">
+              Tái cấu trúc chiến dịch TikTok Shop từ mức ROI 2.0 và bổ sung nguồn video sản xuất bằng AI để nuôi thuật toán,
+              giúp cải thiện hiệu suất chuyển đổi và mở rộng doanh thu vượt mục tiêu.
+            </p>
+            <div class="kpi-grid-4">
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">156.2M</span>
+                <span class="kpi-lbl">Doanh thu</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">13.11</span>
+                <span class="kpi-lbl">ROI</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">833</span>
+                <span class="kpi-lbl">Đơn hàng</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">9K–15K</span>
+                <span class="kpi-lbl">CPA (VNĐ)</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <span class="budget-note">Chi phí Ads: <strong class="font-mono">11,92M VNĐ</strong></span>
+              <button class="btn btn-outline btn-sm open-modal-btn" data-case="anhthao" type="button">
+                Tóm tắt nhanh →
+              </button>
+            </div>
+          </article>
+
+          <!-- Case Study 5: Student Startup Projects -->
+          <article class="project-card reveal" data-category="startup">
+            <div class="project-top">
+              <span class="badge badge-emerald">Startup &amp; Digital Business</span>
+              <span class="project-tag font-mono">2023 – 2024</span>
+            </div>
+            <h3 class="project-title">Medilea Lá Bàng &amp; Yogi Melts — Dự án Khởi nghiệp đạt giải</h3>
+            <p class="project-summary">
+              Xây dựng website bán hàng, Fanpage, kế hoạch bán hàng/tài chính, sản xuất video và ấn phẩm truyền thông
+              cho 2 dự án sinh viên đạt giải cấp trường &amp; toàn quốc.
+            </p>
+            <div class="kpi-grid-2">
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">Giải Nhì</span>
+                <span class="kpi-lbl">Kinh doanh Số (DBC)</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-num font-mono">1.000+</span>
+                <span class="kpi-lbl">Lượt dùng thử Yogi Melts</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <span class="budget-note">Website · Social · Sales Plan</span>
+              <button class="btn btn-outline btn-sm open-modal-btn" data-case="startup" type="button">
+                Xem 2 dự án →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills, Tools & Certifications -->
+    <section class="section section-tinted" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">04 / Kỹ năng &amp; Chứng chỉ</p>
+          <h2 class="section-title">skills, tools &amp; certifications<span class="text-amber">.</span></h2>
+        </div>
+
+        <!-- Core Skills Pills from CV -->
+        <div class="skills-ribbon reveal">
+          <span class="skill-pill">Facebook Ads</span>
+          <span class="skill-pill">TikTok Ads &amp; Shop</span>
+          <span class="skill-pill">Google Ads</span>
+          <span class="skill-pill">Content &amp; Kịch bản</span>
+          <span class="skill-pill">CapCut &amp; Premiere</span>
+          <span class="skill-pill">Photoshop &amp; Illustrator</span>
+          <span class="skill-pill highlight">AI &amp; Python Automation</span>
+        </div>
+
+        <div class="stc-grid">
+          <!-- Tools Card -->
+          <div class="panel-card reveal">
+            <div class="panel-head">
+              <h3>tools<span class="text-amber">.</span></h3>
+              <div class="tool-tabs" role="tablist" aria-label="Nhóm công cụ">
+                <button class="tool-tab active" data-tool="all" type="button">Tất cả</button>
+                <button class="tool-tab" data-tool="ads" type="button">Quảng cáo</button>
+                <button class="tool-tab" data-tool="analytics" type="button">Đo lường</button>
+                <button class="tool-tab" data-tool="design" type="button">Thiết kế &amp; Video</button>
+                <button class="tool-tab" data-tool="ai" type="button">AI &amp; Python</button>
+              </div>
+            </div>
+
+            <div class="tools-grid" id="toolsGrid">
+              <div class="tool-item" data-group="ads">
+                <span class="tool-badge t-blue">FB</span>
+                <div><strong>Facebook Ads</strong><small>Tối ưu chuyển đổi · A/B Test</small></div>
+              </div>
+              <div class="tool-item" data-group="ads">
+                <span class="tool-badge t-dark">TT</span>
+                <div><strong>TikTok Ads &amp; Shop</strong><small>GMV Max · Scale ngân sách</small></div>
+              </div>
+              <div class="tool-item" data-group="ads">
+                <span class="tool-badge t-amber">G</span>
+                <div><strong>Google Ads</strong><small>Nghiên cứu từ khóa · Search</small></div>
+              </div>
+              <div class="tool-item" data-group="analytics">
+                <span class="tool-badge t-amber">GA</span>
+                <div><strong>Google Analytics</strong><small>Đo lường lưu lượng &amp; chuyển đổi</small></div>
+              </div>
+              <div class="tool-item" data-group="analytics">
+                <span class="tool-badge t-blue">LS</span>
+                <div><strong>Google Looker Studio</strong><small>Lập báo cáo hiệu suất trực quan</small></div>
+              </div>
+              <div class="tool-item" data-group="analytics">
+                <span class="tool-badge t-indigo">MC</span>
+                <div><strong>Microsoft Clarity</strong><small>Phân tích hành vi người dùng</small></div>
+              </div>
+              <div class="tool-item" data-group="design">
+                <span class="tool-badge t-navy">Ps</span>
+                <div><strong>Adobe Photoshop</strong><small>Thiết kế ấn phẩm &amp; Creative</small></div>
+              </div>
+              <div class="tool-item" data-group="design">
+                <span class="tool-badge t-brown">Ai</span>
+                <div><strong>Adobe Illustrator</strong><small>Branding &amp; Graphic Assets</small></div>
+              </div>
+              <div class="tool-item" data-group="design">
+                <span class="tool-badge t-cyan">Cv</span>
+                <div><strong>Canva</strong><small>Social Content &amp; Proposal</small></div>
+              </div>
+              <div class="tool-item" data-group="design">
+                <span class="tool-badge t-dark">Pr</span>
+                <div><strong>CapCut &amp; Premiere</strong><small>Dựng &amp; chỉnh sửa video Ads</small></div>
+              </div>
+              <div class="tool-item" data-group="ai">
+                <span class="tool-badge t-emerald">Py</span>
+                <div><strong>Python &amp; AI Tools</strong><small>Tự động hóa quy trình &amp; Tool Ads</small></div>
+              </div>
+              <div class="tool-item" data-group="ai">
+                <span class="tool-badge t-blue">AI</span>
+                <div><strong>AI Content &amp; Workflow</strong><small>Tạo ảnh/video, kịch bản, lập kế hoạch</small></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications Card -->
+          <div class="panel-card reveal">
+            <div class="panel-head">
+              <h3>certification<span class="text-coral">.</span></h3>
+            </div>
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-icon">📢</div>
+                <div>
+                  <strong>Chứng nhận Khóa học Quảng cáo TikTok và Google Ads</strong>
+                  <p>Nền tảng chuyên sâu về thiết lập, tối ưu và tuân thủ chính sách quảng cáo đa nền tảng.</p>
+                </div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon">🎨</div>
+                <div>
+                  <strong>Chứng chỉ Thiết kế Đồ họa (ITPlus)</strong>
+                  <p>Thành thạo Adobe Photoshop, Illustrator, InDesign phục vụ sản xuất Creative Assets.</p>
+                </div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon">💼</div>
+                <div>
+                  <strong>Tin học văn phòng (MOS Associate)</strong>
+                  <p>Thành thạo Microsoft Word, Excel, PowerPoint trong phân tích số liệu và báo cáo.</p>
+                </div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon">🌐</div>
+                <div>
+                  <strong>Tiếng Anh B1</strong>
+                  <p>Đọc hiểu tài liệu chuyên ngành, nền tảng quảng cáo và thị trường thương mại quốc tế.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards & Achievements -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">05 / Thành tựu</p>
+          <h2 class="section-title">Giải thưởng &amp; Ghi nhận<span class="text-amber">.</span></h2>
+        </div>
+
+        <div class="awards-grid">
+          <div class="award-card reveal">
+            <div class="award-rank">02</div>
+            <span class="badge badge-amber">Giải Nhì</span>
+            <h3>Cuộc thi Sinh viên Kinh doanh Số</h3>
+            <p>
+              Nội dung Ý tưởng Kinh doanh Số — Đội thi <strong>MELILEA LÁ BÀNG</strong> (Trường Đại học Nguyễn Tất Thành).
+            </p>
+          </div>
+          <div class="award-card reveal">
+            <div class="award-rank">03</div>
+            <span class="badge badge-dark">Giải Ba</span>
+            <h3>Cuộc thi Design Thinking</h3>
+            <p>
+              <strong>BE YOU BRANDING</strong> — Tư duy thiết kế lấy người dùng làm trung tâm và xây dựng giải pháp thương hiệu.
+            </p>
+          </div>
+          <div class="award-card reveal">
+            <div class="award-rank">KK</div>
+            <span class="badge badge-coral">Giải Khuyến khích</span>
+            <h3>Cuộc thi Sinh viên Khởi nghiệp</h3>
+            <p>
+              Dự án <strong>YOGI MELTS</strong> — Sản phẩm sữa chua trái cây sấy thăng hoa, triển khai đa kênh &amp; dùng thử thực tế.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-contact" id="contact">
+      <div class="container contact-wrap reveal">
+        <div class="contact-left">
+          <div class="thank-you-mark">
+            <span class="spark-left" aria-hidden="true">✨</span>
+            <h2 class="thank-you-title">thank you!</h2>
+          </div>
+          <p class="contact-sub">looking forward to work with you.</p>
+          <p class="contact-desc">
+            Tôi sẵn sàng cho các cơ hội hợp tác vị trí <strong>Digital Marketing Specialist / Performance Ads</strong>
+            hoặc đồng hành xây dựng hệ thống quảng cáo &amp; tự động hóa bằng AI cho doanh nghiệp của bạn.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="c-icon">📞</div>
+              <div class="c-info">
+                <span>Điện thoại / Zalo</span>
+                <a href="tel:+84373820064" class="font-mono">+84 373 820 064</a>
+              </div>
+              <button class="copy-btn" data-copy="+84 373 820 064" type="button" title="Sao chép số điện thoại">Copy</button>
+            </div>
+
+            <div class="contact-card">
+              <div class="c-icon">✉️</div>
+              <div class="c-info">
+                <span>Email</span>
+                <a href="mailto:Ngochaonguyen03.mkt@gmail.com">Ngochaonguyen03.mkt@gmail.com</a>
+              </div>
+              <button class="copy-btn" data-copy="Ngochaonguyen03.mkt@gmail.com" type="button" title="Sao chép email">Copy</button>
+            </div>
+
+            <div class="contact-card">
+              <div class="c-icon">📍</div>
+              <div class="c-info">
+                <span>Khu vực</span>
+                <a href="#contact">Phường Gò Vấp, TP. Hồ Chí Minh</a>
+              </div>
+              <button class="copy-btn" data-copy="Phường Gò Vấp, TP. Hồ Chí Minh" type="button" title="Sao chép địa chỉ">Copy</button>
+            </div>
+
+            <div class="contact-card">
+              <div class="c-icon">in</div>
+              <div class="c-info">
+                <span>LinkedIn</span>
+                <a href="https://www.linkedin.com/in/ngochaomkt" target="_blank" rel="noopener noreferrer">
+                  linkedin.com/in/ngochaomkt
+                </a>
+              </div>
+              <button class="copy-btn" data-copy="https://www.linkedin.com/in/ngochaomkt" type="button" title="Sao chép LinkedIn">Copy</button>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <h3>Gửi lời nhắn nhanh</h3>
+          <p>Điền thông tin để mở trình gửi email với nội dung đã soạn sẵn.</p>
+          <label>
+            <span>Họ tên / Công ty của bạn</span>
+            <input type="text" id="senderName" placeholder="VD: Anh Minh - Brand ABC" required />
+          </label>
+          <label>
+            <span>Chủ đề trao đổi</span>
+            <select id="senderTopic">
+              <option value="Cơ hội việc làm / Tuyển dụng Digital Marketing">Cơ hội việc làm / Tuyển dụng</option>
+              <option value="Hợp tác chạy Performance Ads (FB/TikTok/Google)">Hợp tác Performance Ads (FB / TikTok / Google)</option>
+              <option value="Xây dựng Tool AI & Tự động hóa Ads">Xây dựng Tool AI &amp; Tự động hóa</option>
+              <option value="Trao đổi khác">Trao đổi khác</option>
+            </select>
+          </label>
+          <label>
+            <span>Nội dung lời nhắn</span>
+            <textarea id="senderMessage" rows="4" placeholder="Mô tả ngắn nhu cầu hoặc lịch phỏng vấn..." required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-full">Gửi qua Email →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 <strong>Nguyễn Ngọc Hảo</strong> · Digital Marketing Specialist Portfolio</p>
+      <a href="#top" class="back-top">Lên đầu trang ↑</a>
+    </div>
+  </footer>
+
+  <!-- Case Study Detail Modal -->
+  <div class="modal-backdrop" id="caseModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Đóng cửa sổ">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
