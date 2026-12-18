@@ -1497,3 +1497,46 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+.partner-directory {
+  margin-top: 0.2rem;
+}
+
+.partner-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 92px;
+  padding: 0.95rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-paper);
+}
+
+.partner-card strong {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.partner-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.partner-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  background: var(--dark-bar);
+  color: #fff;
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.partner-link:hover {
+  background: var(--amber);
+  color: var(--ink);
+}

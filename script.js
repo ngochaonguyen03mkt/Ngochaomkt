@@ -1,4 +1,36 @@
 const CASE_DATA = {
+  adsagency: {
+    badge: "Performance Marketing · AdsAgency Việt Nam · 03/2026 – 11/2026",
+    title: "AdsAgency Việt Nam — Quản lý chiến dịch đa ngành, đa nền tảng",
+    subtitle: "Vận hành hơn 20 dự án đối tác với tổng ngân sách quảng cáo trên 600 triệu VNĐ/tháng.",
+    context: [
+      "Tiếp nhận mục tiêu kinh doanh, nghiên cứu sản phẩm và tệp khách hàng để xây dựng kế hoạch quảng cáo cùng chương trình ưu đãi phù hợp.",
+      "Triển khai và tối ưu chiến dịch trên Facebook, TikTok và TikTok Shop; phối hợp nội dung, A/B testing và theo dõi hiệu quả hằng ngày."
+    ],
+    results: [
+      { label: "Dự án đối tác", value: "20+" },
+      { label: "Tổng ngân sách Ads", value: ">600 triệu VNĐ / tháng" },
+      { label: "Đối tác quay lại", value: ">50%" },
+      { label: "Nền tảng triển khai", value: "Facebook · TikTok · TikTok Shop" }
+    ],
+    highlights: [
+      { code: "Quản lý hiệu suất", desc: "Theo dõi chỉ số, điều chỉnh ngân sách và tệp đối tượng theo hiệu quả thực tế." },
+      { code: "Creative & A/B testing", desc: "Phối hợp phát triển nội dung, thử nghiệm nhiều hướng tiếp cận và tối ưu theo mục tiêu lợi nhuận." },
+      { code: "AI & tự động hóa", desc: "Xây dựng công cụ AI cá nhân hỗ trợ phân tích dữ liệu và tối ưu quy trình quảng cáo." }
+    ],
+    partners: [
+      { name: "Rosie Hàng Hiệu Authentic", links: [{ platform: "Facebook", url: "https://www.facebook.com/profile.php?id=100063872091283" }] },
+      { name: "Boduno", links: [{ platform: "Facebook", url: "https://www.facebook.com/Boduno.bogiaduanon/" }, { platform: "TikTok", url: "https://www.tiktok.com/@bogiaduanonboduno?lang=vi-VN" }] },
+      { name: "Medivision Nhi Khoa Nhật Bản", links: [{ platform: "Facebook", url: "https://www.facebook.com/Medivision.NhiKhoaNhatBan" }] },
+      { name: "Sen Vàng Long Biên", links: [{ platform: "Facebook", url: "https://www.facebook.com/senvanglongbien" }] },
+      { name: "Phí Thủy Phát Sơn Quảng Đông", links: [{ platform: "Facebook", url: "https://www.facebook.com/phithuyphatsonquangdong" }] },
+      { name: "Hà Phương US", links: [{ platform: "Facebook", url: "https://www.facebook.com/haphuongus84" }] },
+      { name: "Đối tác Facebook · 61590751282662", links: [{ platform: "Facebook", url: "https://www.facebook.com/profile.php?id=61590751282662" }] },
+      { name: "CHXM999", links: [{ platform: "Facebook", url: "https://www.facebook.com/chxm999" }] },
+      { name: "Fosco International", links: [{ platform: "Facebook", url: "https://www.facebook.com/Fosco.International" }] },
+      { name: "Inochi Paper", links: [{ platform: "TikTok", url: "https://www.tiktok.com/@inochipaper?lang=vi-VN" }] }
+    ]
+  },
   japana: {
     badge: "In-house Brand · 06/2025 – 02/2026",
     title: "Japana Việt Nam — Vận hành Ads đa kênh đạt doanh thu 800–900M/tháng",
@@ -216,6 +248,16 @@ document.addEventListener("DOMContentLoaded", () => {
       )
       .join("");
 
+    const partnersHtml = (data.partners || [])
+      .map((partner) => `
+        <article class="partner-card">
+          <strong>${partner.name}</strong>
+          <div class="partner-links">
+            ${partner.links.map((link) => `<a class="partner-link" href="${link.url}" target="_blank" rel="noopener noreferrer">${link.platform} ↗</a>`).join("")}
+          </div>
+        </article>`)
+      .join("");
+
     modalBody.innerHTML = `
       <span class="badge badge-amber">${data.badge}</span>
       <h2 id="modalTitle" style="margin:0.75rem 0 0.35rem;font-size:1.45rem;line-height:1.3;">${data.title}</h2>
@@ -235,6 +277,13 @@ document.addEventListener("DOMContentLoaded", () => {
         <h3 style="margin:0 0 0.35rem;font-size:1.05rem;">Điểm nhấn triển khai</h3>
         <div class="modal-grid-2">${highlightsHtml}</div>
       </div>
+
+      ${partnersHtml ? `
+      <div class="modal-section">
+        <h3 style="margin:0 0 0.35rem;font-size:1.05rem;">Một số đối tác tiêu biểu</h3>
+        <p style="margin:0 0 0.8rem;color:var(--ink-soft);font-size:0.86rem;">Danh sách chọn lọc; mở trang đối tác trên nền tảng tương ứng.</p>
+        <div class="modal-grid-2 partner-directory">${partnersHtml}</div>
+      </div>` : ""}
     `;
 
     modal.classList.add("open");
