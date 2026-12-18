@@ -2,7 +2,7 @@ const CASE_DATA = {
   adsagency: {
     badge: "Performance Marketing · AdsAgency Việt Nam · 03/2026 – 11/2026",
     title: "AdsAgency Việt Nam — Quản lý chiến dịch đa ngành, đa nền tảng",
-    subtitle: "Vận hành hơn 20 dự án đối tác với tổng ngân sách quảng cáo trên 600 triệu VNĐ/tháng.",
+    subtitle: "Vận hành hơn 20 dự án đối tác. Danh sách dưới đây gồm 10 thương hiệu với tổng ngân sách 690 triệu VNĐ/tháng.",
     context: [
       "Tiếp nhận mục tiêu kinh doanh, nghiên cứu sản phẩm và tệp khách hàng để xây dựng kế hoạch quảng cáo cùng chương trình ưu đãi phù hợp.",
       "Triển khai và tối ưu chiến dịch trên Facebook, TikTok và TikTok Shop; phối hợp nội dung, A/B testing và theo dõi hiệu quả hằng ngày."
@@ -10,6 +10,7 @@ const CASE_DATA = {
     results: [
       { label: "Dự án đối tác", value: "20+" },
       { label: "Tổng ngân sách Ads", value: ">600 triệu VNĐ / tháng" },
+      { label: "10 đối tác liệt kê", value: "690 triệu VNĐ / tháng" },
       { label: "Đối tác quay lại", value: ">50%" },
       { label: "Nền tảng triển khai", value: "Facebook · TikTok · TikTok Shop" }
     ],
@@ -19,16 +20,16 @@ const CASE_DATA = {
       { code: "AI & tự động hóa", desc: "Xây dựng công cụ AI cá nhân hỗ trợ phân tích dữ liệu và tối ưu quy trình quảng cáo." }
     ],
     partners: [
-      { name: "Rosie Hàng Hiệu Authentic", links: [{ platform: "Facebook", url: "https://www.facebook.com/profile.php?id=100063872091283" }] },
-      { name: "Boduno", links: [{ platform: "Facebook", url: "https://www.facebook.com/Boduno.bogiaduanon/" }, { platform: "TikTok", url: "https://www.tiktok.com/@bogiaduanonboduno?lang=vi-VN" }] },
-      { name: "Medivision Nhi Khoa Nhật Bản", links: [{ platform: "Facebook", url: "https://www.facebook.com/Medivision.NhiKhoaNhatBan" }] },
-      { name: "Sen Vàng Long Biên", links: [{ platform: "Facebook", url: "https://www.facebook.com/senvanglongbien" }] },
-      { name: "Phí Thủy Phát Sơn Quảng Đông", links: [{ platform: "Facebook", url: "https://www.facebook.com/phithuyphatsonquangdong" }] },
-      { name: "Hà Phương US", links: [{ platform: "Facebook", url: "https://www.facebook.com/haphuongus84" }] },
-      { name: "Đối tác Facebook · 61590751282662", links: [{ platform: "Facebook", url: "https://www.facebook.com/profile.php?id=61590751282662" }] },
-      { name: "CHXM999", links: [{ platform: "Facebook", url: "https://www.facebook.com/chxm999" }] },
-      { name: "Fosco International", links: [{ platform: "Facebook", url: "https://www.facebook.com/Fosco.International" }] },
-      { name: "Inochi Paper", links: [{ platform: "TikTok", url: "https://www.tiktok.com/@inochipaper?lang=vi-VN" }] }
+      { name: "Rosie Hàng Hiệu Authentic", monogram: "RH", budget: "100 triệu VNĐ / tháng", links: [{ platform: "Facebook", url: "https://www.facebook.com/profile.php?id=100063872091283" }] },
+      { name: "Boduno", monogram: "B", budget: "30 triệu VNĐ / tháng", links: [{ platform: "Facebook", url: "https://www.facebook.com/Boduno.bogiaduanon/" }, { platform: "TikTok", url: "https://www.tiktok.com/@bogiaduanonboduno?lang=vi-VN" }] },
+      { name: "Medivision Nhi Khoa Nhật Bản", monogram: "M", budget: "50 triệu VNĐ / tháng", links: [{ platform: "Facebook", url: "https://www.facebook.com/Medivision.NhiKhoaNhatBan" }] },
+      { name: "Sen Vàng Long Biên", monogram: "SV", budget: "50 triệu VNĐ / tháng", links: [{ platform: "Facebook", url: "https://www.facebook.com/senvanglongbien" }] },
+      { name: "Phí Thủy Phát Sơn Quảng Đông", monogram: "PT", budget: "80 triệu VNĐ / tháng", links: [{ platform: "Facebook", url: "https://www.facebook.com/phithuyphatsonquangdong" }] },
+      { name: "Hà Phương US", monogram: "HP", budget: "100 triệu VNĐ / tháng", links: [{ platform: "Facebook", url: "https://www.facebook.com/haphuongus84" }] },
+      { name: "An Phú Energy", monogram: "AP", budget: "30 triệu VNĐ / tháng", links: [{ platform: "Facebook", url: "https://www.facebook.com/profile.php?id=61590751282662" }] },
+      { name: "Cửa Hàng xe máy 999", monogram: "999", budget: "50 triệu VNĐ / tháng", links: [{ platform: "Facebook", url: "https://www.facebook.com/chxm999" }] },
+      { name: "Fosco International", monogram: "F", budget: "100 triệu VNĐ / tháng", links: [{ platform: "Facebook", url: "https://www.facebook.com/Fosco.International" }] },
+      { name: "Inochi Paper", monogram: "I", budget: "100 triệu VNĐ / tháng", links: [{ platform: "TikTok", url: "https://www.tiktok.com/@inochipaper?lang=vi-VN" }] }
     ]
   },
   japana: {
@@ -251,10 +252,14 @@ document.addEventListener("DOMContentLoaded", () => {
     const partnersHtml = (data.partners || [])
       .map((partner) => `
         <article class="partner-card">
-          <strong>${partner.name}</strong>
-          <div class="partner-links">
-            ${partner.links.map((link) => `<a class="partner-link" href="${link.url}" target="_blank" rel="noopener noreferrer">${link.platform} ↗</a>`).join("")}
+          <div class="partner-card-copy">
+            <strong>${partner.name}</strong>
+            <span class="partner-budget">Ngân sách: ${partner.budget}</span>
+            <div class="partner-links">
+              ${partner.links.map((link) => `<a class="partner-link" href="${link.url}" target="_blank" rel="noopener noreferrer">${link.platform} ↗</a>`).join("")}
+            </div>
           </div>
+          <div class="partner-image-placeholder" aria-label="Vị trí ảnh logo ${partner.name}">${partner.monogram}</div>
         </article>`)
       .join("");
 
