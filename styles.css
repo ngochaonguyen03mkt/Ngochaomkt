@@ -399,10 +399,10 @@ a {
   animation: floatBob 4.5s ease-in-out infinite;
 }
 
-.pill-video { top: 14%; left: -4%; animation-delay: 0s; }
-.pill-ads { top: 24%; right: -2%; animation-delay: 0.9s; }
-.pill-content { bottom: 20%; left: -6%; animation-delay: 1.8s; }
-.pill-perf { bottom: 10%; right: -4%; animation-delay: 2.7s; }
+.pill-video { top: 5%; left: -4%; animation-delay: 0s; }
+.pill-ads { top: 42%; right: -2%; animation-delay: 0.9s; }
+.pill-content { bottom: 25%; left: -6%; animation-delay: 1.8s; }
+.pill-perf { bottom: 7%; right: -4%; animation-delay: 2.7s; }
 
 @keyframes floatBob {
   0%, 100% { transform: translateY(0px); }
